@@ -173,7 +173,11 @@ Deep learning system that classifies images as AI-generated or authentic, with a
 
 <img src="https://streak-stats.demolab.com/?user=Mszaffari&theme=transparent&background=0D1117&border=7C3AED&ring=A78BFA&fire=60A5FA&currStreakLabel=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mszaffari&bg_color=0D1117&color=E5E7EB&line=7C3AED&point=60A5FA&area=true&area_color=2563EB&hide_border=true" alt="Contribution graph" />
+### 📅 Contribution Calendar
+
+<a href="https://github.com/Mszaffari">
+  <img width="100%" src="https://ghchart.rshah.org/7C3AED/Mszaffari" alt="Mszaffari's GitHub contribution graph" />
+</a>
 
 </div>
 
