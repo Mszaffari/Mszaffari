@@ -11,6 +11,13 @@
   <a href="https://huggingface.co/Meraj21"><img src="https://img.shields.io/badge/Hugging%20Face-7C3AED?style=for-the-badge&logo=huggingface&logoColor=white" /></a>
 </p>
 
+<!-- Hero image from the portfolio -->
+<a href="https://meraj-zaffari.vercel.app/">
+  <img src="https://meraj-zaffari.vercel.app/anime.png" alt="Meraj - anime football player hero from my portfolio" width="340" />
+</a>
+
+**I turn complex data into AI models that tackle real-world and interstellar problems.**
+
 </div>
 
 <br/>
